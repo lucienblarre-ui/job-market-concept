@@ -4,9 +4,7 @@
 
 A university website concept with one added idea: a **Job Market** tab. Search a course and see what its graduates do next, using official public data.
 
-[![Demo: searching a course, its score, vacancies chart, graduate outcomes and summary](docs/demo.gif)](docs/demo.mp4)
-
-[Watch the video in better quality](docs/demo.mp4)
+![Demo: searching a course, its score, vacancies chart, graduate outcomes and summary](docs/demo.gif)
 
 ## Features
 

@@ -6,7 +6,7 @@
 
 A university website concept with one added idea: a **Job Market** tab. Search a course and see what its graduates do next, using official public data.
 
-![Computer Science page: score, explanation and vacancies chart](docs/Demonstration.mov)
+![Computer Science page: score, explanation and vacancies chart](docs/Demonstration)
 
 ## Features
 

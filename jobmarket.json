@@ -1,0 +1,3980 @@
+{
+ "updated": "2026-12-29",
+ "courses": {
+  "accounting-and-finance---ba-hons": {
+   "work": 80,
+   "workSample": 10,
+   "workYears": "2023-24",
+   "skilled": 35,
+   "skilledSample": 10,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 30000,
+   "subject": "Finance",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 70,
+    "Working and studying": 10,
+    "Studying": 0,
+    "Unemployed": 10,
+    "Other": 10
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDACFINA/FullTime/"
+  },
+  "accounting-and-finance-including-foundation-year---ba-hons": {
+   "work": 80,
+   "workSample": 10,
+   "workYears": "2023-24",
+   "skilled": 35,
+   "skilledSample": 10,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 30000,
+   "subject": "Finance",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 70,
+    "Working and studying": 10,
+    "Studying": 0,
+    "Unemployed": 10,
+    "Other": 10
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDACFINA/FullTime/"
+  },
+  "airline-airport-and-aviation-management---bsc-hons": {
+   "work": null,
+   "workSample": null,
+   "workYears": null,
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 30000,
+   "subject": "Management studies",
+   "subjectLevel": false,
+   "activities": null,
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDAAAMAN/FullTime/"
+  },
+  "airline-airport-and-aviation-management-including-foundation-year---bsc-hons": {
+   "work": null,
+   "workSample": null,
+   "workYears": null,
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 30000,
+   "subject": "Management studies",
+   "subjectLevel": false,
+   "activities": null,
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDAAAMAN/FullTime/"
+  },
+  "architectural-technology---bsc-hons": {
+   "work": null,
+   "workSample": null,
+   "workYears": null,
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 26000,
+   "subject": "Architecture",
+   "subjectLevel": false,
+   "activities": null,
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDARCTNL/FullTime/"
+  },
+  "architecture---ba-hons": {
+   "work": null,
+   "workSample": null,
+   "workYears": null,
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 26000,
+   "subject": "Architecture",
+   "subjectLevel": false,
+   "activities": null,
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDARCHIT/FullTime/"
+  },
+  "architecture-including-foundation-year---ba-hons": {
+   "work": null,
+   "workSample": null,
+   "workYears": null,
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 26000,
+   "subject": "Architecture",
+   "subjectLevel": false,
+   "activities": null,
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDARCHIT/FullTime/"
+  },
+  "banking-and-finance---bsc-hons": {
+   "work": 70,
+   "workSample": 15,
+   "workYears": "2023-24",
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 30000,
+   "subject": "Finance",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 60,
+    "Working and studying": 5,
+    "Studying": 5,
+    "Unemployed": 25,
+    "Other": 10
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDBANKFN/FullTime/"
+  },
+  "banking-and-finance-including-foundation-year---bsc-hons": {
+   "work": 70,
+   "workSample": 15,
+   "workYears": "2023-24",
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 30000,
+   "subject": "Finance",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 60,
+    "Working and studying": 5,
+    "Studying": 5,
+    "Unemployed": 25,
+    "Other": 10
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDBANKFN/FullTime/"
+  },
+  "biochemistry---bsc-hons": {
+   "work": 85,
+   "workSample": 10,
+   "workYears": "2022-24",
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 27000,
+   "subject": "Biosciences",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 50,
+    "Working and studying": 35,
+    "Studying": 0,
+    "Unemployed": 10,
+    "Other": 10
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDBIOCHE/FullTime/"
+  },
+  "biological-science---bsc-hons": {
+   "work": 85,
+   "workSample": 10,
+   "workYears": "2022-24",
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 27000,
+   "subject": "Biosciences",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 50,
+    "Working and studying": 35,
+    "Studying": 0,
+    "Unemployed": 10,
+    "Other": 10
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDBIOSCI/FullTime/"
+  },
+  "biomedical-science---bsc-hons": {
+   "work": 60,
+   "workSample": 10,
+   "workYears": "2023-24",
+   "skilled": 50,
+   "skilledSample": 15,
+   "useful": 35,
+   "usefulSample": 15,
+   "salary": 30000,
+   "salaryRange": [
+    28000,
+    35000
+   ],
+   "salarySample": 30,
+   "salaryYears": "2022-24",
+   "ukSalary": 29500,
+   "subject": "Subjects allied to medicine",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 40,
+    "Working and studying": 20,
+    "Studying": 0,
+    "Unemployed": 20,
+    "Other": 20
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDBMDSCI/FullTime/"
+  },
+  "biomedical-science-including-foundation-year---bsc-hons": {
+   "work": 60,
+   "workSample": 10,
+   "workYears": "2023-24",
+   "skilled": 50,
+   "skilledSample": 15,
+   "useful": 35,
+   "usefulSample": 15,
+   "salary": 30000,
+   "salaryRange": [
+    28000,
+    35000
+   ],
+   "salarySample": 30,
+   "salaryYears": "2022-24",
+   "ukSalary": 29500,
+   "subject": "Subjects allied to medicine",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 40,
+    "Working and studying": 20,
+    "Studying": 0,
+    "Unemployed": 20,
+    "Other": 20
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDBMDSCI/FullTime/"
+  },
+  "building-surveying---bsc-hons": {
+   "work": null,
+   "workSample": null,
+   "workYears": null,
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 28500,
+   "subject": "Architecture, building and planning",
+   "subjectLevel": false,
+   "activities": null,
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDBLDSRY/FullTime/"
+  },
+  "business-management---ba-hons": {
+   "work": null,
+   "workSample": null,
+   "workYears": null,
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 28000,
+   "subject": "Business and management",
+   "subjectLevel": false,
+   "activities": null,
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDBSNMGT/FullTime/"
+  },
+  "business-management-and-marketing---ba-hons": {
+   "work": null,
+   "workSample": null,
+   "workYears": null,
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 27000,
+   "subject": "Marketing",
+   "subjectLevel": false,
+   "activities": null,
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDBMMARK/FullTime/"
+  },
+  "business-management-and-marketing-including-foundation-year---ba-hons": {
+   "work": null,
+   "workSample": null,
+   "workYears": null,
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 27000,
+   "subject": "Marketing",
+   "subjectLevel": false,
+   "activities": null,
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDBMMARK/FullTime/"
+  },
+  "business-management-including-foundation-year---ba-hons": {
+   "work": null,
+   "workSample": null,
+   "workYears": null,
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 28000,
+   "subject": "Business and management",
+   "subjectLevel": false,
+   "activities": null,
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDBSNMGT/FullTime/"
+  },
+  "business-management-with-law---ba-hons": {
+   "work": null,
+   "workSample": null,
+   "workYears": null,
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 26000,
+   "subject": "Law",
+   "subjectLevel": false,
+   "activities": null,
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDBMNLAW/FullTime/"
+  },
+  "chemistry---bsc-hons": {
+   "work": 85,
+   "workSample": 15,
+   "workYears": "2022-24",
+   "skilled": 35,
+   "skilledSample": 10,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 30000,
+   "subject": "Chemistry",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 55,
+    "Working and studying": 10,
+    "Studying": 25,
+    "Unemployed": 10,
+    "Other": 10
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDCHEMST/FullTime/"
+  },
+  "computer-networking-and-cloud-security---beng-hons": {
+   "work": null,
+   "workSample": null,
+   "workYears": null,
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 34000,
+   "subject": "Electrical and electronic engineering",
+   "subjectLevel": false,
+   "activities": null,
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDCMNCDS/FullTime/"
+  },
+  "computer-networking-and-cloud-security-including-foundation-year---beng-hons": {
+   "work": null,
+   "workSample": null,
+   "workYears": null,
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 34000,
+   "subject": "Electrical and electronic engineering",
+   "subjectLevel": false,
+   "activities": null,
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDCMNCDS/FullTime/"
+  },
+  "computer-networking-and-cyber-security---bsc-hons": {
+   "work": 80,
+   "workSample": 25,
+   "workYears": "2023-24",
+   "skilled": 40,
+   "skilledSample": 20,
+   "useful": 15,
+   "usefulSample": 15,
+   "salary": 30000,
+   "salaryRange": [
+    27000,
+    34000
+   ],
+   "salarySample": 10,
+   "salaryYears": "2023-24",
+   "ukSalary": 31000,
+   "subject": "Computing",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 55,
+    "Working and studying": 20,
+    "Studying": 5,
+    "Unemployed": 15,
+    "Other": 5
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDCOMNCS/FullTime/"
+  },
+  "computer-networking-and-cyber-security-including-foundation-year---bsc-hons": {
+   "work": 80,
+   "workSample": 25,
+   "workYears": "2023-24",
+   "skilled": 40,
+   "skilledSample": 20,
+   "useful": 15,
+   "usefulSample": 15,
+   "salary": 30000,
+   "salaryRange": [
+    27000,
+    34000
+   ],
+   "salarySample": 10,
+   "salaryYears": "2023-24",
+   "ukSalary": 31000,
+   "subject": "Computing",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 55,
+    "Working and studying": 20,
+    "Studying": 5,
+    "Unemployed": 15,
+    "Other": 5
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDCOMNCS/FullTime/"
+  },
+  "computer-science---bsc-hons": {
+   "work": 80,
+   "workSample": 25,
+   "workYears": "2023-24",
+   "skilled": 40,
+   "skilledSample": 20,
+   "useful": 15,
+   "usefulSample": 15,
+   "salary": 30000,
+   "salaryRange": [
+    27000,
+    34000
+   ],
+   "salarySample": 10,
+   "salaryYears": "2022-24",
+   "ukSalary": 33000,
+   "subject": "Computer science",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 60,
+    "Working and studying": 15,
+    "Studying": 0,
+    "Unemployed": 15,
+    "Other": 5
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDCMPSCI/FullTime/"
+  },
+  "computer-science-including-foundation-year---bsc-hons": {
+   "work": 80,
+   "workSample": 25,
+   "workYears": "2023-24",
+   "skilled": 40,
+   "skilledSample": 20,
+   "useful": 15,
+   "usefulSample": 15,
+   "salary": 30000,
+   "salaryRange": [
+    27000,
+    34000
+   ],
+   "salarySample": 10,
+   "salaryYears": "2022-24",
+   "ukSalary": 33000,
+   "subject": "Computer science",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 60,
+    "Working and studying": 15,
+    "Studying": 0,
+    "Unemployed": 15,
+    "Other": 5
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDCMPSCI/FullTime/"
+  },
+  "computer-systems-engineering-and-robotics---beng-hons": {
+   "work": null,
+   "workSample": null,
+   "workYears": null,
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 34000,
+   "subject": "Electrical and electronic engineering",
+   "subjectLevel": false,
+   "activities": null,
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDCSENRO/FullTime/"
+  },
+  "computer-systems-engineering-and-robotics-including-foundation-year---beng-hons": {
+   "work": null,
+   "workSample": null,
+   "workYears": null,
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 34000,
+   "subject": "Electrical and electronic engineering",
+   "subjectLevel": false,
+   "activities": null,
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDCSENRO/FullTime/"
+  },
+  "computing---bsc-hons": {
+   "work": 80,
+   "workSample": 50,
+   "workYears": "2023-24",
+   "skilled": 40,
+   "skilledSample": 35,
+   "useful": 15,
+   "usefulSample": 15,
+   "salary": 30000,
+   "salaryRange": [
+    27000,
+    34000
+   ],
+   "salarySample": 10,
+   "salaryYears": "2023-24",
+   "ukSalary": 31000,
+   "subject": "Computing",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 60,
+    "Working and studying": 20,
+    "Studying": 0,
+    "Unemployed": 15,
+    "Other": 5
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDCMPTNG/FullTime/"
+  },
+  "computing-including-foundation-year---bsc-hons": {
+   "work": 80,
+   "workSample": 50,
+   "workYears": "2023-24",
+   "skilled": 40,
+   "skilledSample": 35,
+   "useful": 15,
+   "usefulSample": 15,
+   "salary": 30000,
+   "salaryRange": [
+    27000,
+    34000
+   ],
+   "salarySample": 10,
+   "salaryYears": "2023-24",
+   "ukSalary": 31000,
+   "subject": "Computing",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 60,
+    "Working and studying": 20,
+    "Studying": 0,
+    "Unemployed": 15,
+    "Other": 5
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDCMPTNG/FullTime/"
+  },
+  "construction-management---bsc-hons": {
+   "work": null,
+   "workSample": null,
+   "workYears": null,
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 28500,
+   "subject": "Architecture, building and planning",
+   "subjectLevel": false,
+   "activities": null,
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDCONMGT/FullTime/"
+  },
+  "creative-writing-and-english-literature---ba-hons": {
+   "work": 85,
+   "workSample": 10,
+   "workYears": "2023-24",
+   "skilled": 50,
+   "skilledSample": 15,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 26500,
+   "subject": "English studies",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 50,
+    "Working and studying": 35,
+    "Studying": 0,
+    "Unemployed": 15,
+    "Other": 0
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDCWENLI/FullTime/"
+  },
+  "criminology---bsc-hons": {
+   "work": 77,
+   "workSample": 125,
+   "workYears": "2023-24",
+   "skilled": 52,
+   "skilledSample": 75,
+   "useful": 70,
+   "usefulSample": 45,
+   "salary": 30000,
+   "salaryRange": [
+    28000,
+    38500
+   ],
+   "salarySample": 40,
+   "salaryYears": "2023-24",
+   "ukSalary": 30000,
+   "subject": "Social sciences",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 63,
+    "Working and studying": 12,
+    "Studying": 3,
+    "Unemployed": 9,
+    "Other": 14
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDCRIMGY/FullTime/"
+  },
+  "criminology-and-law---ba-hons": {
+   "work": 77,
+   "workSample": 125,
+   "workYears": "2023-24",
+   "skilled": 52,
+   "skilledSample": 75,
+   "useful": 70,
+   "usefulSample": 45,
+   "salary": 30000,
+   "salaryRange": [
+    28000,
+    38500
+   ],
+   "salarySample": 40,
+   "salaryYears": "2023-24",
+   "ukSalary": 30000,
+   "subject": "Social sciences",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 63,
+    "Working and studying": 12,
+    "Studying": 3,
+    "Unemployed": 9,
+    "Other": 14
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDCRILAW/FullTime/"
+  },
+  "criminology-and-policing---bsc-hons": {
+   "work": 77,
+   "workSample": 125,
+   "workYears": "2023-24",
+   "skilled": 52,
+   "skilledSample": 75,
+   "useful": 70,
+   "usefulSample": 45,
+   "salary": 30000,
+   "salaryRange": [
+    28000,
+    38500
+   ],
+   "salarySample": 40,
+   "salaryYears": "2023-24",
+   "ukSalary": 30000,
+   "subject": "Social sciences",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 63,
+    "Working and studying": 12,
+    "Studying": 3,
+    "Unemployed": 9,
+    "Other": 14
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDCRIPOL/FullTime/"
+  },
+  "criminology-and-psychology---bsc-hons": {
+   "work": 77,
+   "workSample": 125,
+   "workYears": "2023-24",
+   "skilled": 52,
+   "skilledSample": 75,
+   "useful": 70,
+   "usefulSample": 45,
+   "salary": 30000,
+   "salaryRange": [
+    28000,
+    38500
+   ],
+   "salarySample": 40,
+   "salaryYears": "2023-24",
+   "ukSalary": 30000,
+   "subject": "Social sciences",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 63,
+    "Working and studying": 12,
+    "Studying": 3,
+    "Unemployed": 9,
+    "Other": 14
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDCRIPSY/FullTime/"
+  },
+  "criminology-including-foundation-year---bsc-hons": {
+   "work": 77,
+   "workSample": 125,
+   "workYears": "2023-24",
+   "skilled": 52,
+   "skilledSample": 75,
+   "useful": 70,
+   "usefulSample": 45,
+   "salary": 30000,
+   "salaryRange": [
+    28000,
+    38500
+   ],
+   "salarySample": 40,
+   "salaryYears": "2023-24",
+   "ukSalary": 30000,
+   "subject": "Social sciences",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 63,
+    "Working and studying": 12,
+    "Studying": 3,
+    "Unemployed": 9,
+    "Other": 14
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDCRIMGY/FullTime/"
+  },
+  "data-science---bsc-hons": {
+   "work": 80,
+   "workSample": 50,
+   "workYears": "2023-24",
+   "skilled": 40,
+   "skilledSample": 35,
+   "useful": 15,
+   "usefulSample": 15,
+   "salary": 30000,
+   "salaryRange": [
+    27000,
+    34000
+   ],
+   "salarySample": 10,
+   "salaryYears": "2023-24",
+   "ukSalary": 31000,
+   "subject": "Computing",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 60,
+    "Working and studying": 15,
+    "Studying": 0,
+    "Unemployed": 15,
+    "Other": 5
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDDATSCI/FullTime/"
+  },
+  "data-science-including-foundation-year---bsc-hons": {
+   "work": 80,
+   "workSample": 50,
+   "workYears": "2023-24",
+   "skilled": 40,
+   "skilledSample": 35,
+   "useful": 15,
+   "usefulSample": 15,
+   "salary": 30000,
+   "salaryRange": [
+    27000,
+    34000
+   ],
+   "salarySample": 10,
+   "salaryYears": "2023-24",
+   "ukSalary": 31000,
+   "subject": "Computing",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 60,
+    "Working and studying": 15,
+    "Studying": 0,
+    "Unemployed": 15,
+    "Other": 5
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDDATSCI/FullTime/"
+  },
+  "dietetics---bsc-hons": {
+   "work": 85,
+   "workSample": 25,
+   "workYears": "2023-24",
+   "skilled": 90,
+   "skilledSample": 20,
+   "useful": 90,
+   "usefulSample": 15,
+   "salary": 31000,
+   "salaryRange": [
+    29000,
+    35500
+   ],
+   "salarySample": 25,
+   "salaryYears": "2023-24",
+   "ukSalary": 30000,
+   "subject": "Allied health",
+   "subjectLevel": false,
+   "activities": {
+    "Working": 75,
+    "Working and studying": 10,
+    "Studying": 5,
+    "Unemployed": 5,
+    "Other": 10
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDDIETET/FullTime/"
+  },
+  "dietetics-and-nutrition---bsc-hons": {
+   "work": 70,
+   "workSample": 15,
+   "workYears": "2023-24",
+   "skilled": 70,
+   "skilledSample": 40,
+   "useful": 70,
+   "usefulSample": 30,
+   "salary": 31000,
+   "salaryRange": [
+    29000,
+    35500
+   ],
+   "salarySample": 25,
+   "salaryYears": "2023-24",
+   "ukSalary": 30000,
+   "subject": "Allied health",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 60,
+    "Working and studying": 10,
+    "Studying": 0,
+    "Unemployed": 15,
+    "Other": 15
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDDIENUT/FullTime/"
+  },
+  "digital-forensics-and-cyber-security---bsc-hons": {
+   "work": 80,
+   "workSample": 50,
+   "workYears": "2023-24",
+   "skilled": 40,
+   "skilledSample": 35,
+   "useful": 15,
+   "usefulSample": 15,
+   "salary": 30000,
+   "salaryRange": [
+    27000,
+    34000
+   ],
+   "salarySample": 10,
+   "salaryYears": "2023-24",
+   "ukSalary": 31000,
+   "subject": "Computing",
+   "subjectLevel": false,
+   "activities": {
+    "Working": 55,
+    "Working and studying": 20,
+    "Studying": 5,
+    "Unemployed": 15,
+    "Other": 5
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDDIFOCS/FullTime/"
+  },
+  "digital-forensics-and-cyber-security-including-foundation-year---bsc-hons": {
+   "work": 80,
+   "workSample": 50,
+   "workYears": "2023-24",
+   "skilled": 40,
+   "skilledSample": 35,
+   "useful": 15,
+   "usefulSample": 15,
+   "salary": 30000,
+   "salaryRange": [
+    27000,
+    34000
+   ],
+   "salarySample": 10,
+   "salaryYears": "2023-24",
+   "ukSalary": 31000,
+   "subject": "Computing",
+   "subjectLevel": false,
+   "activities": {
+    "Working": 55,
+    "Working and studying": 20,
+    "Studying": 5,
+    "Unemployed": 15,
+    "Other": 5
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDDIFOCS/FullTime/"
+  },
+  "digital-media---ba-hons": {
+   "work": 85,
+   "workSample": 35,
+   "workYears": "2022-24",
+   "skilled": 45,
+   "skilledSample": 25,
+   "useful": 15,
+   "usefulSample": 10,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": "2022-24",
+   "ukSalary": 26000,
+   "subject": "Media studies",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 75,
+    "Working and studying": 10,
+    "Studying": 0,
+    "Unemployed": 10,
+    "Other": 5
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDDIGMDA/FullTime/"
+  },
+  "digital-media-including-foundation-year---ba-hons": {
+   "work": 85,
+   "workSample": 35,
+   "workYears": "2022-24",
+   "skilled": 45,
+   "skilledSample": 25,
+   "useful": 15,
+   "usefulSample": 10,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": "2022-24",
+   "ukSalary": 26000,
+   "subject": "Media studies",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 75,
+    "Working and studying": 10,
+    "Studying": 0,
+    "Unemployed": 10,
+    "Other": 5
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDDIGMDA/FullTime/"
+  },
+  "early-childhood-studies---ba-hons": {
+   "work": 75,
+   "workSample": 45,
+   "workYears": "2022-24",
+   "skilled": 50,
+   "skilledSample": 30,
+   "useful": 80,
+   "usefulSample": 25,
+   "salary": 27000,
+   "salaryRange": [
+    22000,
+    32000
+   ],
+   "salarySample": 15,
+   "salaryYears": "2022-24",
+   "ukSalary": 25000,
+   "subject": "Childhood and youth studies",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 70,
+    "Working and studying": 5,
+    "Studying": 0,
+    "Unemployed": 5,
+    "Other": 15
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDERLYCS/FullTime/"
+  },
+  "early-childhood-studies-including-foundation-year---ba-hons": {
+   "work": 75,
+   "workSample": 45,
+   "workYears": "2022-24",
+   "skilled": 50,
+   "skilledSample": 30,
+   "useful": 80,
+   "usefulSample": 25,
+   "salary": 27000,
+   "salaryRange": [
+    22000,
+    32000
+   ],
+   "salarySample": 15,
+   "salaryYears": "2022-24",
+   "ukSalary": 25000,
+   "subject": "Childhood and youth studies",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 70,
+    "Working and studying": 5,
+    "Studying": 0,
+    "Unemployed": 5,
+    "Other": 15
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDERLYCS/FullTime/"
+  },
+  "economics---bsc-hons": {
+   "work": 77,
+   "workSample": 125,
+   "workYears": "2023-24",
+   "skilled": 52,
+   "skilledSample": 75,
+   "useful": 70,
+   "usefulSample": 45,
+   "salary": 30000,
+   "salaryRange": [
+    28000,
+    38500
+   ],
+   "salarySample": 40,
+   "salaryYears": "2023-24",
+   "ukSalary": 30000,
+   "subject": "Social sciences",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 63,
+    "Working and studying": 12,
+    "Studying": 3,
+    "Unemployed": 9,
+    "Other": 14
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDECNMIC/FullTime/"
+  },
+  "economics-including-foundation-year---bsc-hons": {
+   "work": 77,
+   "workSample": 125,
+   "workYears": "2023-24",
+   "skilled": 52,
+   "skilledSample": 75,
+   "useful": 70,
+   "usefulSample": 45,
+   "salary": 30000,
+   "salaryRange": [
+    28000,
+    38500
+   ],
+   "salarySample": 40,
+   "salaryYears": "2023-24",
+   "ukSalary": 30000,
+   "subject": "Social sciences",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 63,
+    "Working and studying": 12,
+    "Studying": 3,
+    "Unemployed": 9,
+    "Other": 14
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDECNMIC/FullTime/"
+  },
+  "education---ba-hons": {
+   "work": null,
+   "workSample": null,
+   "workYears": null,
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 27000,
+   "subject": "Education",
+   "subjectLevel": false,
+   "activities": null,
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDEDUCTN/FullTime/"
+  },
+  "education-including-foundation-year---ba-hons": {
+   "work": null,
+   "workSample": null,
+   "workYears": null,
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 27000,
+   "subject": "Education",
+   "subjectLevel": false,
+   "activities": null,
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDEDUCTN/FullTime/"
+  },
+  "electronic-engineering-and-internet-of-things---beng-hons": {
+   "work": null,
+   "workSample": null,
+   "workYears": null,
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 34000,
+   "subject": "Electrical and electronic engineering",
+   "subjectLevel": false,
+   "activities": null,
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDEEGIOT/FullTime/"
+  },
+  "electronic-engineering-and-internet-of-things-including-foundation-year---beng-hons": {
+   "work": null,
+   "workSample": null,
+   "workYears": null,
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 34000,
+   "subject": "Electrical and electronic engineering",
+   "subjectLevel": false,
+   "activities": null,
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDEEGIOT/FullTime/"
+  },
+  "fashion---ba-hons": {
+   "work": 75,
+   "workSample": 45,
+   "workYears": "2023-24",
+   "skilled": 55,
+   "skilledSample": 25,
+   "useful": 40,
+   "usefulSample": 15,
+   "salary": 27000,
+   "salaryRange": [
+    25000,
+    28500
+   ],
+   "salarySample": 10,
+   "salaryYears": "2023-24",
+   "ukSalary": 25500,
+   "subject": "Design studies",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 60,
+    "Working and studying": 10,
+    "Studying": 5,
+    "Unemployed": 15,
+    "Other": 10
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDFSHION/FullTime/"
+  },
+  "fashion-including-foundation-year---ba-hons": {
+   "work": 75,
+   "workSample": 45,
+   "workYears": "2023-24",
+   "skilled": 55,
+   "skilledSample": 25,
+   "useful": 40,
+   "usefulSample": 15,
+   "salary": 27000,
+   "salaryRange": [
+    25000,
+    28500
+   ],
+   "salarySample": 10,
+   "salaryYears": "2023-24",
+   "ukSalary": 25500,
+   "subject": "Design studies",
+   "subjectLevel": true,
+   "activities": {
+    "Working": 60,
+    "Working and studying": 10,
+    "Studying": 5,
+    "Unemployed": 15,
+    "Other": 10
+   },
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDFSHION/FullTime/"
+  },
+  "fashion-photography---ba-hons": {
+   "work": null,
+   "workSample": null,
+   "workYears": null,
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 25000,
+   "subject": "Cinematics and photography",
+   "subjectLevel": false,
+   "activities": null,
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDFASPHO/FullTime/"
+  },
+  "fashion-photography-including-foundation-year---ba-hons": {
+   "work": null,
+   "workSample": null,
+   "workYears": null,
+   "skilled": null,
+   "skilledSample": null,
+   "useful": null,
+   "usefulSample": null,
+   "salary": null,
+   "salaryRange": null,
+   "salarySample": null,
+   "salaryYears": null,
+   "ukSalary": 25000,
+   "subject": "Cinematics and photography",
+   "subjectLevel": false,
+   "activities": null,
+   "url": "https://discoveruni.gov.uk/course-details/10004048/UDFASPHO/FullTime/"
+  }
+ },
+ "sectors": {
+  "jp9l": {
+   "name": "Construction",
+   "title": "UK Job Vacancies (thousands) - Construction",
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/jp9l/unem",
+   "months": [
+    [
+     "2021 OCT",
+     41
+    ],
+    [
+     "2021 NOV",
+     40
+    ],
+    [
+     "2021 DEC",
+     38
+    ],
+    [
+     "2022 JAN",
+     46
+    ],
+    [
+     "2022 FEB",
+     45
+    ],
+    [
+     "2022 MAR",
+     49
+    ],
+    [
+     "2022 APR",
+     50
+    ],
+    [
+     "2022 MAY",
+     51
+    ],
+    [
+     "2022 JUN",
+     46
+    ],
+    [
+     "2022 JUL",
+     47
+    ],
+    [
+     "2022 AUG",
+     47
+    ],
+    [
+     "2022 SEP",
+     48
+    ],
+    [
+     "2022 OCT",
+     46
+    ],
+    [
+     "2022 NOV",
+     42
+    ],
+    [
+     "2022 DEC",
+     40
+    ],
+    [
+     "2023 JAN",
+     38
+    ],
+    [
+     "2023 FEB",
+     39
+    ],
+    [
+     "2023 MAR",
+     39
+    ],
+    [
+     "2023 APR",
+     36
+    ],
+    [
+     "2023 MAY",
+     39
+    ],
+    [
+     "2023 JUN",
+     39
+    ],
+    [
+     "2023 JUL",
+     36
+    ],
+    [
+     "2023 AUG",
+     33
+    ],
+    [
+     "2023 SEP",
+     33
+    ],
+    [
+     "2023 OCT",
+     35
+    ],
+    [
+     "2023 NOV",
+     36
+    ],
+    [
+     "2023 DEC",
+     35
+    ],
+    [
+     "2024 JAN",
+     36
+    ],
+    [
+     "2024 FEB",
+     37
+    ],
+    [
+     "2024 MAR",
+     36
+    ],
+    [
+     "2024 APR",
+     38
+    ],
+    [
+     "2024 MAY",
+     37
+    ],
+    [
+     "2024 JUN",
+     38
+    ],
+    [
+     "2024 JUL",
+     39
+    ],
+    [
+     "2024 AUG",
+     39
+    ],
+    [
+     "2024 SEP",
+     36
+    ],
+    [
+     "2024 OCT",
+     33
+    ],
+    [
+     "2024 NOV",
+     34
+    ],
+    [
+     "2024 DEC",
+     41
+    ],
+    [
+     "2025 JAN",
+     43
+    ],
+    [
+     "2025 FEB",
+     43
+    ],
+    [
+     "2025 MAR",
+     33
+    ],
+    [
+     "2025 APR",
+     33
+    ],
+    [
+     "2025 MAY",
+     30
+    ],
+    [
+     "2025 JUN",
+     31
+    ],
+    [
+     "2025 JUL",
+     31
+    ],
+    [
+     "2025 AUG",
+     30
+    ],
+    [
+     "2025 SEP",
+     30
+    ],
+    [
+     "2025 OCT",
+     29
+    ],
+    [
+     "2025 NOV",
+     30
+    ],
+    [
+     "2025 DEC",
+     29
+    ],
+    [
+     "2026 JAN",
+     27
+    ],
+    [
+     "2026 FEB",
+     28
+    ],
+    [
+     "2026 MAR",
+     30
+    ],
+    [
+     "2026 APR",
+     31
+    ],
+    [
+     "2026 MAY",
+     34
+    ],
+    [
+     "2026 JUN",
+     33
+    ],
+    [
+     "2026 JUL",
+     31
+    ],
+    [
+     "2026 AUG",
+     29
+    ],
+    [
+     "2026 SEP",
+     27
+    ],
+    [
+     "2026 OCT",
+     26
+    ]
+   ]
+  },
+  "jp9p": {
+   "name": "Information and communication",
+   "title": "UK Job Vacancies (thousands) - Information & Communication.",
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/jp9p/unem",
+   "months": [
+    [
+     "2021 OCT",
+     70
+    ],
+    [
+     "2021 NOV",
+     70
+    ],
+    [
+     "2021 DEC",
+     74
+    ],
+    [
+     "2022 JAN",
+     76
+    ],
+    [
+     "2022 FEB",
+     75
+    ],
+    [
+     "2022 MAR",
+     77
+    ],
+    [
+     "2022 APR",
+     76
+    ],
+    [
+     "2022 MAY",
+     78
+    ],
+    [
+     "2022 JUN",
+     70
+    ],
+    [
+     "2022 JUL",
+     68
+    ],
+    [
+     "2022 AUG",
+     65
+    ],
+    [
+     "2022 SEP",
+     63
+    ],
+    [
+     "2022 OCT",
+     61
+    ],
+    [
+     "2022 NOV",
+     57
+    ],
+    [
+     "2022 DEC",
+     52
+    ],
+    [
+     "2023 JAN",
+     52
+    ],
+    [
+     "2023 FEB",
+     54
+    ],
+    [
+     "2023 MAR",
+     51
+    ],
+    [
+     "2023 APR",
+     50
+    ],
+    [
+     "2023 MAY",
+     47
+    ],
+    [
+     "2023 JUN",
+     47
+    ],
+    [
+     "2023 JUL",
+     47
+    ],
+    [
+     "2023 AUG",
+     45
+    ],
+    [
+     "2023 SEP",
+     44
+    ],
+    [
+     "2023 OCT",
+     43
+    ],
+    [
+     "2023 NOV",
+     42
+    ],
+    [
+     "2023 DEC",
+     44
+    ],
+    [
+     "2024 JAN",
+     41
+    ],
+    [
+     "2024 FEB",
+     42
+    ],
+    [
+     "2024 MAR",
+     37
+    ],
+    [
+     "2024 APR",
+     40
+    ],
+    [
+     "2024 MAY",
+     41
+    ],
+    [
+     "2024 JUN",
+     41
+    ],
+    [
+     "2024 JUL",
+     41
+    ],
+    [
+     "2024 AUG",
+     38
+    ],
+    [
+     "2024 SEP",
+     39
+    ],
+    [
+     "2024 OCT",
+     38
+    ],
+    [
+     "2024 NOV",
+     38
+    ],
+    [
+     "2024 DEC",
+     36
+    ],
+    [
+     "2025 JAN",
+     35
+    ],
+    [
+     "2025 FEB",
+     35
+    ],
+    [
+     "2025 MAR",
+     36
+    ],
+    [
+     "2025 APR",
+     35
+    ],
+    [
+     "2025 MAY",
+     35
+    ],
+    [
+     "2025 JUN",
+     34
+    ],
+    [
+     "2025 JUL",
+     36
+    ],
+    [
+     "2025 AUG",
+     37
+    ],
+    [
+     "2025 SEP",
+     35
+    ],
+    [
+     "2025 OCT",
+     35
+    ],
+    [
+     "2025 NOV",
+     37
+    ],
+    [
+     "2025 DEC",
+     38
+    ],
+    [
+     "2026 JAN",
+     40
+    ],
+    [
+     "2026 FEB",
+     37
+    ],
+    [
+     "2026 MAR",
+     39
+    ],
+    [
+     "2026 APR",
+     39
+    ],
+    [
+     "2026 MAY",
+     40
+    ],
+    [
+     "2026 JUN",
+     37
+    ],
+    [
+     "2026 JUL",
+     36
+    ],
+    [
+     "2026 AUG",
+     36
+    ],
+    [
+     "2026 SEP",
+     36
+    ],
+    [
+     "2026 OCT",
+     38
+    ]
+   ]
+  },
+  "jp9q": {
+   "name": "Finance and insurance",
+   "title": "UK Job Vacancies (thousands) - Financial & Insurance Activities.",
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/jp9q/unem",
+   "months": [
+    [
+     "2021 OCT",
+     48
+    ],
+    [
+     "2021 NOV",
+     47
+    ],
+    [
+     "2021 DEC",
+     50
+    ],
+    [
+     "2022 JAN",
+     48
+    ],
+    [
+     "2022 FEB",
+     49
+    ],
+    [
+     "2022 MAR",
+     51
+    ],
+    [
+     "2022 APR",
+     53
+    ],
+    [
+     "2022 MAY",
+     56
+    ],
+    [
+     "2022 JUN",
+     54
+    ],
+    [
+     "2022 JUL",
+     54
+    ],
+    [
+     "2022 AUG",
+     53
+    ],
+    [
+     "2022 SEP",
+     50
+    ],
+    [
+     "2022 OCT",
+     50
+    ],
+    [
+     "2022 NOV",
+     49
+    ],
+    [
+     "2022 DEC",
+     49
+    ],
+    [
+     "2023 JAN",
+     46
+    ],
+    [
+     "2023 FEB",
+     43
+    ],
+    [
+     "2023 MAR",
+     41
+    ],
+    [
+     "2023 APR",
+     39
+    ],
+    [
+     "2023 MAY",
+     38
+    ],
+    [
+     "2023 JUN",
+     39
+    ],
+    [
+     "2023 JUL",
+     38
+    ],
+    [
+     "2023 AUG",
+     36
+    ],
+    [
+     "2023 SEP",
+     36
+    ],
+    [
+     "2023 OCT",
+     36
+    ],
+    [
+     "2023 NOV",
+     35
+    ],
+    [
+     "2023 DEC",
+     33
+    ],
+    [
+     "2024 JAN",
+     33
+    ],
+    [
+     "2024 FEB",
+     35
+    ],
+    [
+     "2024 MAR",
+     35
+    ],
+    [
+     "2024 APR",
+     34
+    ],
+    [
+     "2024 MAY",
+     33
+    ],
+    [
+     "2024 JUN",
+     31
+    ],
+    [
+     "2024 JUL",
+     33
+    ],
+    [
+     "2024 AUG",
+     34
+    ],
+    [
+     "2024 SEP",
+     36
+    ],
+    [
+     "2024 OCT",
+     34
+    ],
+    [
+     "2024 NOV",
+     34
+    ],
+    [
+     "2024 DEC",
+     35
+    ],
+    [
+     "2025 JAN",
+     36
+    ],
+    [
+     "2025 FEB",
+     34
+    ],
+    [
+     "2025 MAR",
+     33
+    ],
+    [
+     "2025 APR",
+     33
+    ],
+    [
+     "2025 MAY",
+     32
+    ],
+    [
+     "2025 JUN",
+     33
+    ],
+    [
+     "2025 JUL",
+     34
+    ],
+    [
+     "2025 AUG",
+     33
+    ],
+    [
+     "2025 SEP",
+     34
+    ],
+    [
+     "2025 OCT",
+     34
+    ],
+    [
+     "2025 NOV",
+     34
+    ],
+    [
+     "2025 DEC",
+     32
+    ],
+    [
+     "2026 JAN",
+     32
+    ],
+    [
+     "2026 FEB",
+     32
+    ],
+    [
+     "2026 MAR",
+     32
+    ],
+    [
+     "2026 APR",
+     31
+    ],
+    [
+     "2026 MAY",
+     32
+    ],
+    [
+     "2026 JUN",
+     31
+    ],
+    [
+     "2026 JUL",
+     31
+    ],
+    [
+     "2026 AUG",
+     31
+    ],
+    [
+     "2026 SEP",
+     31
+    ],
+    [
+     "2026 OCT",
+     30
+    ]
+   ]
+  },
+  "jp9s": {
+   "name": "Professional, scientific and technical",
+   "title": "UK Job Vacancies (thousands) - Professional, Scientific & Technical Activities.",
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/jp9s/unem",
+   "months": [
+    [
+     "2021 OCT",
+     114
+    ],
+    [
+     "2021 NOV",
+     119
+    ],
+    [
+     "2021 DEC",
+     122
+    ],
+    [
+     "2022 JAN",
+     121
+    ],
+    [
+     "2022 FEB",
+     125
+    ],
+    [
+     "2022 MAR",
+     126
+    ],
+    [
+     "2022 APR",
+     133
+    ],
+    [
+     "2022 MAY",
+     131
+    ],
+    [
+     "2022 JUN",
+     131
+    ],
+    [
+     "2022 JUL",
+     128
+    ],
+    [
+     "2022 AUG",
+     124
+    ],
+    [
+     "2022 SEP",
+     124
+    ],
+    [
+     "2022 OCT",
+     119
+    ],
+    [
+     "2022 NOV",
+     114
+    ],
+    [
+     "2022 DEC",
+     108
+    ],
+    [
+     "2023 JAN",
+     107
+    ],
+    [
+     "2023 FEB",
+     108
+    ],
+    [
+     "2023 MAR",
+     106
+    ],
+    [
+     "2023 APR",
+     101
+    ],
+    [
+     "2023 MAY",
+     98
+    ],
+    [
+     "2023 JUN",
+     97
+    ],
+    [
+     "2023 JUL",
+     95
+    ],
+    [
+     "2023 AUG",
+     93
+    ],
+    [
+     "2023 SEP",
+     92
+    ],
+    [
+     "2023 OCT",
+     93
+    ],
+    [
+     "2023 NOV",
+     94
+    ],
+    [
+     "2023 DEC",
+     92
+    ],
+    [
+     "2024 JAN",
+     89
+    ],
+    [
+     "2024 FEB",
+     87
+    ],
+    [
+     "2024 MAR",
+     88
+    ],
+    [
+     "2024 APR",
+     90
+    ],
+    [
+     "2024 MAY",
+     88
+    ],
+    [
+     "2024 JUN",
+     88
+    ],
+    [
+     "2024 JUL",
+     87
+    ],
+    [
+     "2024 AUG",
+     86
+    ],
+    [
+     "2024 SEP",
+     85
+    ],
+    [
+     "2024 OCT",
+     81
+    ],
+    [
+     "2024 NOV",
+     82
+    ],
+    [
+     "2024 DEC",
+     82
+    ],
+    [
+     "2025 JAN",
+     81
+    ],
+    [
+     "2025 FEB",
+     79
+    ],
+    [
+     "2025 MAR",
+     77
+    ],
+    [
+     "2025 APR",
+     74
+    ],
+    [
+     "2025 MAY",
+     74
+    ],
+    [
+     "2025 JUN",
+     74
+    ],
+    [
+     "2025 JUL",
+     77
+    ],
+    [
+     "2025 AUG",
+     77
+    ],
+    [
+     "2025 SEP",
+     77
+    ],
+    [
+     "2025 OCT",
+     77
+    ],
+    [
+     "2025 NOV",
+     77
+    ],
+    [
+     "2025 DEC",
+     75
+    ],
+    [
+     "2026 JAN",
+     75
+    ],
+    [
+     "2026 FEB",
+     75
+    ],
+    [
+     "2026 MAR",
+     72
+    ],
+    [
+     "2026 APR",
+     68
+    ],
+    [
+     "2026 MAY",
+     70
+    ],
+    [
+     "2026 JUN",
+     70
+    ],
+    [
+     "2026 JUL",
+     69
+    ],
+    [
+     "2026 AUG",
+     70
+    ],
+    [
+     "2026 SEP",
+     71
+    ],
+    [
+     "2026 OCT",
+     74
+    ]
+   ]
+  },
+  "jp9u": {
+   "name": "Public administration",
+   "title": "UK Job Vacancies (thousands) - Public Administration & Defence.",
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/jp9u/unem",
+   "months": [
+    [
+     "2021 OCT",
+     31
+    ],
+    [
+     "2021 NOV",
+     32
+    ],
+    [
+     "2021 DEC",
+     31
+    ],
+    [
+     "2022 JAN",
+     33
+    ],
+    [
+     "2022 FEB",
+     34
+    ],
+    [
+     "2022 MAR",
+     35
+    ],
+    [
+     "2022 APR",
+     34
+    ],
+    [
+     "2022 MAY",
+     36
+    ],
+    [
+     "2022 JUN",
+     38
+    ],
+    [
+     "2022 JUL",
+     38
+    ],
+    [
+     "2022 AUG",
+     37
+    ],
+    [
+     "2022 SEP",
+     37
+    ],
+    [
+     "2022 OCT",
+     37
+    ],
+    [
+     "2022 NOV",
+     36
+    ],
+    [
+     "2022 DEC",
+     36
+    ],
+    [
+     "2023 JAN",
+     36
+    ],
+    [
+     "2023 FEB",
+     36
+    ],
+    [
+     "2023 MAR",
+     36
+    ],
+    [
+     "2023 APR",
+     34
+    ],
+    [
+     "2023 MAY",
+     35
+    ],
+    [
+     "2023 JUN",
+     34
+    ],
+    [
+     "2023 JUL",
+     34
+    ],
+    [
+     "2023 AUG",
+     32
+    ],
+    [
+     "2023 SEP",
+     32
+    ],
+    [
+     "2023 OCT",
+     33
+    ],
+    [
+     "2023 NOV",
+     32
+    ],
+    [
+     "2023 DEC",
+     32
+    ],
+    [
+     "2024 JAN",
+     31
+    ],
+    [
+     "2024 FEB",
+     32
+    ],
+    [
+     "2024 MAR",
+     31
+    ],
+    [
+     "2024 APR",
+     32
+    ],
+    [
+     "2024 MAY",
+     32
+    ],
+    [
+     "2024 JUN",
+     31
+    ],
+    [
+     "2024 JUL",
+     30
+    ],
+    [
+     "2024 AUG",
+     29
+    ],
+    [
+     "2024 SEP",
+     29
+    ],
+    [
+     "2024 OCT",
+     30
+    ],
+    [
+     "2024 NOV",
+     30
+    ],
+    [
+     "2024 DEC",
+     29
+    ],
+    [
+     "2025 JAN",
+     28
+    ],
+    [
+     "2025 FEB",
+     28
+    ],
+    [
+     "2025 MAR",
+     29
+    ],
+    [
+     "2025 APR",
+     28
+    ],
+    [
+     "2025 MAY",
+     28
+    ],
+    [
+     "2025 JUN",
+     29
+    ],
+    [
+     "2025 JUL",
+     29
+    ],
+    [
+     "2025 AUG",
+     30
+    ],
+    [
+     "2025 SEP",
+     30
+    ],
+    [
+     "2025 OCT",
+     30
+    ],
+    [
+     "2025 NOV",
+     30
+    ],
+    [
+     "2025 DEC",
+     29
+    ],
+    [
+     "2026 JAN",
+     29
+    ],
+    [
+     "2026 FEB",
+     30
+    ],
+    [
+     "2026 MAR",
+     29
+    ],
+    [
+     "2026 APR",
+     28
+    ],
+    [
+     "2026 MAY",
+     29
+    ],
+    [
+     "2026 JUN",
+     30
+    ],
+    [
+     "2026 JUL",
+     31
+    ],
+    [
+     "2026 AUG",
+     29
+    ],
+    [
+     "2026 SEP",
+     28
+    ],
+    [
+     "2026 OCT",
+     28
+    ]
+   ]
+  },
+  "jp9v": {
+   "name": "Education",
+   "title": "UK Job Vacancies (thousands) - Education.",
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/jp9v/unem",
+   "months": [
+    [
+     "2021 OCT",
+     63
+    ],
+    [
+     "2021 NOV",
+     66
+    ],
+    [
+     "2021 DEC",
+     68
+    ],
+    [
+     "2022 JAN",
+     70
+    ],
+    [
+     "2022 FEB",
+     67
+    ],
+    [
+     "2022 MAR",
+     67
+    ],
+    [
+     "2022 APR",
+     67
+    ],
+    [
+     "2022 MAY",
+     69
+    ],
+    [
+     "2022 JUN",
+     66
+    ],
+    [
+     "2022 JUL",
+     71
+    ],
+    [
+     "2022 AUG",
+     71
+    ],
+    [
+     "2022 SEP",
+     77
+    ],
+    [
+     "2022 OCT",
+     70
+    ],
+    [
+     "2022 NOV",
+     69
+    ],
+    [
+     "2022 DEC",
+     64
+    ],
+    [
+     "2023 JAN",
+     66
+    ],
+    [
+     "2023 FEB",
+     68
+    ],
+    [
+     "2023 MAR",
+     67
+    ],
+    [
+     "2023 APR",
+     64
+    ],
+    [
+     "2023 MAY",
+     63
+    ],
+    [
+     "2023 JUN",
+     62
+    ],
+    [
+     "2023 JUL",
+     62
+    ],
+    [
+     "2023 AUG",
+     60
+    ],
+    [
+     "2023 SEP",
+     61
+    ],
+    [
+     "2023 OCT",
+     60
+    ],
+    [
+     "2023 NOV",
+     59
+    ],
+    [
+     "2023 DEC",
+     57
+    ],
+    [
+     "2024 JAN",
+     58
+    ],
+    [
+     "2024 FEB",
+     57
+    ],
+    [
+     "2024 MAR",
+     57
+    ],
+    [
+     "2024 APR",
+     58
+    ],
+    [
+     "2024 MAY",
+     57
+    ],
+    [
+     "2024 JUN",
+     57
+    ],
+    [
+     "2024 JUL",
+     55
+    ],
+    [
+     "2024 AUG",
+     55
+    ],
+    [
+     "2024 SEP",
+     53
+    ],
+    [
+     "2024 OCT",
+     53
+    ],
+    [
+     "2024 NOV",
+     51
+    ],
+    [
+     "2024 DEC",
+     51
+    ],
+    [
+     "2025 JAN",
+     52
+    ],
+    [
+     "2025 FEB",
+     49
+    ],
+    [
+     "2025 MAR",
+     47
+    ],
+    [
+     "2025 APR",
+     44
+    ],
+    [
+     "2025 MAY",
+     43
+    ],
+    [
+     "2025 JUN",
+     46
+    ],
+    [
+     "2025 JUL",
+     47
+    ],
+    [
+     "2025 AUG",
+     50
+    ],
+    [
+     "2025 SEP",
+     49
+    ],
+    [
+     "2025 OCT",
+     50
+    ],
+    [
+     "2025 NOV",
+     51
+    ],
+    [
+     "2025 DEC",
+     50
+    ],
+    [
+     "2026 JAN",
+     47
+    ],
+    [
+     "2026 FEB",
+     48
+    ],
+    [
+     "2026 MAR",
+     49
+    ],
+    [
+     "2026 APR",
+     49
+    ],
+    [
+     "2026 MAY",
+     46
+    ],
+    [
+     "2026 JUN",
+     45
+    ],
+    [
+     "2026 JUL",
+     44
+    ],
+    [
+     "2026 AUG",
+     44
+    ],
+    [
+     "2026 SEP",
+     46
+    ],
+    [
+     "2026 OCT",
+     45
+    ]
+   ]
+  },
+  "jp9x": {
+   "name": "Arts, entertainment and recreation",
+   "title": "UK Job Vacancies (thousands) - Arts, Entertainment & Recreation.",
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/jp9x/unem",
+   "months": [
+    [
+     "2021 OCT",
+     33
+    ],
+    [
+     "2021 NOV",
+     32
+    ],
+    [
+     "2021 DEC",
+     28
+    ],
+    [
+     "2022 JAN",
+     31
+    ],
+    [
+     "2022 FEB",
+     34
+    ],
+    [
+     "2022 MAR",
+     37
+    ],
+    [
+     "2022 APR",
+     34
+    ],
+    [
+     "2022 MAY",
+     34
+    ],
+    [
+     "2022 JUN",
+     34
+    ],
+    [
+     "2022 JUL",
+     34
+    ],
+    [
+     "2022 AUG",
+     34
+    ],
+    [
+     "2022 SEP",
+     30
+    ],
+    [
+     "2022 OCT",
+     28
+    ],
+    [
+     "2022 NOV",
+     25
+    ],
+    [
+     "2022 DEC",
+     25
+    ],
+    [
+     "2023 JAN",
+     27
+    ],
+    [
+     "2023 FEB",
+     29
+    ],
+    [
+     "2023 MAR",
+     28
+    ],
+    [
+     "2023 APR",
+     28
+    ],
+    [
+     "2023 MAY",
+     28
+    ],
+    [
+     "2023 JUN",
+     28
+    ],
+    [
+     "2023 JUL",
+     28
+    ],
+    [
+     "2023 AUG",
+     27
+    ],
+    [
+     "2023 SEP",
+     23
+    ],
+    [
+     "2023 OCT",
+     20
+    ],
+    [
+     "2023 NOV",
+     18
+    ],
+    [
+     "2023 DEC",
+     17
+    ],
+    [
+     "2024 JAN",
+     15
+    ],
+    [
+     "2024 FEB",
+     13
+    ],
+    [
+     "2024 MAR",
+     17
+    ],
+    [
+     "2024 APR",
+     19
+    ],
+    [
+     "2024 MAY",
+     20
+    ],
+    [
+     "2024 JUN",
+     17
+    ],
+    [
+     "2024 JUL",
+     17
+    ],
+    [
+     "2024 AUG",
+     18
+    ],
+    [
+     "2024 SEP",
+     18
+    ],
+    [
+     "2024 OCT",
+     17
+    ],
+    [
+     "2024 NOV",
+     17
+    ],
+    [
+     "2024 DEC",
+     19
+    ],
+    [
+     "2025 JAN",
+     19
+    ],
+    [
+     "2025 FEB",
+     18
+    ],
+    [
+     "2025 MAR",
+     18
+    ],
+    [
+     "2025 APR",
+     16
+    ],
+    [
+     "2025 MAY",
+     16
+    ],
+    [
+     "2025 JUN",
+     15
+    ],
+    [
+     "2025 JUL",
+     15
+    ],
+    [
+     "2025 AUG",
+     14
+    ],
+    [
+     "2025 SEP",
+     15
+    ],
+    [
+     "2025 OCT",
+     16
+    ],
+    [
+     "2025 NOV",
+     17
+    ],
+    [
+     "2025 DEC",
+     17
+    ],
+    [
+     "2026 JAN",
+     16
+    ],
+    [
+     "2026 FEB",
+     13
+    ],
+    [
+     "2026 MAR",
+     12
+    ],
+    [
+     "2026 APR",
+     12
+    ],
+    [
+     "2026 MAY",
+     13
+    ],
+    [
+     "2026 JUN",
+     13
+    ],
+    [
+     "2026 JUL",
+     14
+    ],
+    [
+     "2026 AUG",
+     12
+    ],
+    [
+     "2026 SEP",
+     14
+    ],
+    [
+     "2026 OCT",
+     14
+    ]
+   ]
+  },
+  "jp9w": {
+   "name": "Health and social work",
+   "title": "UK Job Vacancies (thousands) - Human Health & Social Work.",
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/jp9w/unem",
+   "months": [
+    [
+     "2021 OCT",
+     194
+    ],
+    [
+     "2021 NOV",
+     202
+    ],
+    [
+     "2021 DEC",
+     204
+    ],
+    [
+     "2022 JAN",
+     210
+    ],
+    [
+     "2022 FEB",
+     213
+    ],
+    [
+     "2022 MAR",
+     212
+    ],
+    [
+     "2022 APR",
+     212
+    ],
+    [
+     "2022 MAY",
+     210
+    ],
+    [
+     "2022 JUN",
+     216
+    ],
+    [
+     "2022 JUL",
+     214
+    ],
+    [
+     "2022 AUG",
+     216
+    ],
+    [
+     "2022 SEP",
+     208
+    ],
+    [
+     "2022 OCT",
+     207
+    ],
+    [
+     "2022 NOV",
+     205
+    ],
+    [
+     "2022 DEC",
+     205
+    ],
+    [
+     "2023 JAN",
+     201
+    ],
+    [
+     "2023 FEB",
+     198
+    ],
+    [
+     "2023 MAR",
+     193
+    ],
+    [
+     "2023 APR",
+     189
+    ],
+    [
+     "2023 MAY",
+     185
+    ],
+    [
+     "2023 JUN",
+     181
+    ],
+    [
+     "2023 JUL",
+     182
+    ],
+    [
+     "2023 AUG",
+     179
+    ],
+    [
+     "2023 SEP",
+     178
+    ],
+    [
+     "2023 OCT",
+     174
+    ],
+    [
+     "2023 NOV",
+     171
+    ],
+    [
+     "2023 DEC",
+     167
+    ],
+    [
+     "2024 JAN",
+     162
+    ],
+    [
+     "2024 FEB",
+     163
+    ],
+    [
+     "2024 MAR",
+     162
+    ],
+    [
+     "2024 APR",
+     160
+    ],
+    [
+     "2024 MAY",
+     158
+    ],
+    [
+     "2024 JUN",
+     154
+    ],
+    [
+     "2024 JUL",
+     150
+    ],
+    [
+     "2024 AUG",
+     147
+    ],
+    [
+     "2024 SEP",
+     144
+    ],
+    [
+     "2024 OCT",
+     144
+    ],
+    [
+     "2024 NOV",
+     141
+    ],
+    [
+     "2024 DEC",
+     143
+    ],
+    [
+     "2025 JAN",
+     138
+    ],
+    [
+     "2025 FEB",
+     135
+    ],
+    [
+     "2025 MAR",
+     134
+    ],
+    [
+     "2025 APR",
+     133
+    ],
+    [
+     "2025 MAY",
+     135
+    ],
+    [
+     "2025 JUN",
+     132
+    ],
+    [
+     "2025 JUL",
+     130
+    ],
+    [
+     "2025 AUG",
+     127
+    ],
+    [
+     "2025 SEP",
+     127
+    ],
+    [
+     "2025 OCT",
+     123
+    ],
+    [
+     "2025 NOV",
+     124
+    ],
+    [
+     "2025 DEC",
+     125
+    ],
+    [
+     "2026 JAN",
+     125
+    ],
+    [
+     "2026 FEB",
+     125
+    ],
+    [
+     "2026 MAR",
+     126
+    ],
+    [
+     "2026 APR",
+     125
+    ],
+    [
+     "2026 MAY",
+     123
+    ],
+    [
+     "2026 JUN",
+     122
+    ],
+    [
+     "2026 JUL",
+     124
+    ],
+    [
+     "2026 AUG",
+     123
+    ],
+    [
+     "2026 SEP",
+     122
+    ],
+    [
+     "2026 OCT",
+     124
+    ]
+   ]
+  }
+ },
+ "pay": {
+  "url": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/fc451c21-513a-441a-bffc-21cc552a3917",
+  "taxYear": "2023-24",
+  "fields": {
+   "Total": {
+    "undergraduate": [
+     26000,
+     33300,
+     38800
+    ],
+    "postgraduate": [
+     32200,
+     39500,
+     42500
+    ],
+    "graduates": 440100
+   },
+   "Geography, earth and environmental studies": {
+    "undergraduate": [
+     25600,
+     35500,
+     43200
+    ],
+    "postgraduate": [
+     31800,
+     39500,
+     45400
+    ],
+    "graduates": 8345
+   },
+   "Business and management": {
+    "undergraduate": [
+     26000,
+     35100,
+     42100
+    ],
+    "postgraduate": [
+     35500,
+     49400,
+     54500
+    ],
+    "graduates": 52640
+   },
+   "Education and teaching": {
+    "postgraduate": [
+     39500,
+     42800,
+     43600
+    ],
+    "undergraduate": [
+     24500,
+     29300,
+     29600
+    ],
+    "graduates": 22375
+   },
+   "Nursing and midwifery": {
+    "undergraduate": [
+     34000,
+     37300,
+     38400
+    ],
+    "postgraduate": [
+     41700,
+     43200,
+     42500
+    ],
+    "graduates": 23990
+   },
+   "History and archaeology": {
+    "postgraduate": [
+     26400,
+     32200,
+     35900
+    ],
+    "graduates": 12130,
+    "undergraduate": [
+     23800,
+     32600,
+     40300
+    ]
+   },
+   "Medical sciences": {
+    "postgraduate": [
+     37700,
+     45400,
+     47600
+    ],
+    "graduates": 11420,
+    "undergraduate": [
+     27100,
+     40600,
+     45800
+    ]
+   },
+   "Health and social care": {
+    "postgraduate": [
+     38100,
+     39200,
+     39500
+    ],
+    "graduates": 12860,
+    "undergraduate": [
+     26700,
+     29600,
+     32900
+    ]
+   },
+   "Sociology, social policy and anthropology": {
+    "postgraduate": [
+     31500,
+     37300,
+     42100
+    ],
+    "undergraduate": [
+     23400,
+     30000,
+     34400
+    ],
+    "graduates": 16855
+   },
+   "Allied health": {
+    "undergraduate": [
+     29300,
+     34800,
+     35900
+    ],
+    "postgraduate": [
+     34000,
+     40300,
+     39200
+    ],
+    "graduates": 16330
+   },
+   "MBA": {
+    "postgraduate": [
+     72800,
+     80200,
+     79600
+    ],
+    "graduates": 3775
+   },
+   "PGCE": {
+    "postgraduate": [
+     27800,
+     35500,
+     38100
+    ],
+    "graduates": 18390
+   },
+   "Politics": {
+    "undergraduate": [
+     26000,
+     37000,
+     47200
+    ],
+    "postgraduate": [
+     32600,
+     43900,
+     49400
+    ],
+    "graduates": 8870
+   },
+   "Philosophy and religious studies": {
+    "undergraduate": [
+     24200,
+     32600,
+     38800
+    ],
+    "postgraduate": [
+     27300,
+     34400,
+     38100
+    ],
+    "graduates": 3945
+   },
+   "Economics": {
+    "undergraduate": [
+     30700,
+     51200,
+     71400
+    ],
+    "postgraduate": [
+     38400,
+     57800,
+     71000
+    ],
+    "graduates": 8370
+   },
+   "English studies": {
+    "undergraduate": [
+     22300,
+     30400,
+     35100
+    ],
+    "postgraduate": [
+     25600,
+     29300,
+     33800
+    ],
+    "graduates": 11195
+   },
+   "Mathematical sciences": {
+    "undergraduate": [
+     29900,
+     43900,
+     53800
+    ],
+    "postgraduate": [
+     38100,
+     48700,
+     55600
+    ],
+    "graduates": 6455
+   },
+   "Performing arts": {
+    "undergraduate": [
+     18700,
+     25600,
+     29700
+    ],
+    "postgraduate": [
+     22300,
+     27800,
+     30700
+    ],
+    "graduates": 13525
+   },
+   "General, applied and forensic sciences": {
+    "postgraduate": [
+     27400,
+     31100,
+     36200
+    ],
+    "undergraduate": [
+     24500,
+     30400,
+     35900
+    ],
+    "graduates": 2715
+   },
+   "Media, journalism and communications": {
+    "undergraduate": [
+     22000,
+     28500,
+     34000
+    ],
+    "postgraduate": [
+     27800,
+     32900,
+     38800
+    ],
+    "graduates": 8430
+   },
+   "Psychology": {
+    "postgraduate": [
+     28900,
+     34000,
+     38400
+    ],
+    "undergraduate": [
+     22700,
+     29600,
+     35100
+    ],
+    "graduates": 25345
+   },
+   "Creative arts and design": {
+    "undergraduate": [
+     20900,
+     27100,
+     30000
+    ],
+    "postgraduate": [
+     23900,
+     27800,
+     29600
+    ],
+    "graduates": 23305
+   },
+   "Biosciences": {
+    "undergraduate": [
+     23800,
+     32900,
+     39900
+    ],
+    "graduates": 10890,
+    "postgraduate": [
+     28900,
+     35500,
+     41400
+    ]
+   },
+   "Medicine and dentistry": {
+    "undergraduate": [
+     42800,
+     56400,
+     64800
+    ],
+    "postgraduate": [
+     47900,
+     53100,
+     58200
+    ],
+    "graduates": 11610
+   },
+   "Architecture, building and planning": {
+    "undergraduate": [
+     29600,
+     39200,
+     48700
+    ],
+    "postgraduate": [
+     35500,
+     44700,
+     47200
+    ],
+    "graduates": 10250
+   },
+   "Computing": {
+    "undergraduate": [
+     29300,
+     39900,
+     46800
+    ],
+    "postgraduate": [
+     40600,
+     52000,
+     57800
+    ],
+    "graduates": 19035
+   },
+   "Law": {
+    "postgraduate": [
+     32200,
+     50500,
+     50500
+    ],
+    "undergraduate": [
+     23800,
+     33300,
+     43900
+    ],
+    "graduates": 23710
+   },
+   "Combined and general studies": {
+    "undergraduate": [
+     24900,
+     30700,
+     32200
+    ],
+    "graduates": 3600,
+    "postgraduate": [
+     32200,
+     32900,
+     38800
+    ]
+   },
+   "Engineering": {
+    "undergraduate": [
+     32200,
+     44300,
+     53100
+    ],
+    "postgraduate": [
+     37300,
+     50100,
+     56700
+    ],
+    "graduates": 18505
+   },
+   "Sport and exercise sciences": {
+    "undergraduate": [
+     22000,
+     30700,
+     37300
+    ],
+    "postgraduate": [
+     26700,
+     33700,
+     40300
+    ],
+    "graduates": 9035
+   },
+   "Physics and astronomy": {
+    "undergraduate": [
+     29600,
+     43600,
+     54200
+    ],
+    "postgraduate": [
+     35900,
+     45800,
+     49000
+    ],
+    "graduates": 3495
+   },
+   "Pharmacology, toxicology and pharmacy": {
+    "undergraduate": [
+     26400,
+     42200,
+     43600
+    ],
+    "postgraduate": [
+     46900,
+     48300,
+     50500
+    ],
+    "graduates": 5265
+   },
+   "Languages and area studies": {
+    "postgraduate": [
+     28200,
+     33700,
+     36000
+    ],
+    "graduates": 4420,
+    "undergraduate": [
+     24900,
+     35500,
+     41000
+    ]
+   },
+   "Agriculture, food and related studies": {
+    "undergraduate": [
+     23400,
+     28500,
+     30700
+    ],
+    "graduates": 2815,
+    "postgraduate": [
+     31100,
+     32600,
+     36400
+    ]
+   },
+   "Chemistry": {
+    "undergraduate": [
+     27100,
+     38100,
+     45000
+    ],
+    "postgraduate": [
+     28900,
+     38100,
+     44700
+    ],
+    "graduates": 3260
+   },
+   "Materials and technology": {
+    "postgraduate": [
+     36600,
+     42500,
+     43300
+    ],
+    "undergraduate": [
+     27400,
+     32600,
+     38700
+    ],
+    "graduates": 1430
+   },
+   "Veterinary sciences": {
+    "undergraduate": [
+     33300,
+     39500,
+     41300
+    ],
+    "postgraduate": [
+     47700,
+     43600,
+     39900
+    ],
+    "graduates": 1505
+   },
+   "Celtic studies": {
+    "undergraduate": [
+     null,
+     null,
+     29600
+    ],
+    "postgraduate": [
+     null,
+     null,
+     null
+    ],
+    "graduates": 10
+   }
+  }
+ },
+ "completion": {
+  "url": "https://www.officeforstudents.org.uk/data-and-analysis/student-outcomes-data-dashboard/get-the-data/",
+  "started": "2017-2020",
+  "fields": {
+   "Business and management": {
+    "undergraduate": {
+     "rate": 70,
+     "students": 3200
+    },
+    "postgraduate": {
+     "rate": 70,
+     "students": 320
+    }
+   },
+   "Creative arts and design": {
+    "undergraduate": {
+     "rate": 81,
+     "students": 1150
+    },
+    "postgraduate": {
+     "rate": 67,
+     "students": 120
+    }
+   },
+   "Education and teaching": {
+    "undergraduate": {
+     "rate": 79,
+     "students": 510
+    },
+    "postgraduate": {
+     "rate": 66,
+     "students": 120
+    }
+   },
+   "Computing": {
+    "undergraduate": {
+     "rate": 71,
+     "students": 770
+    },
+    "postgraduate": {
+     "rate": 74,
+     "students": 140
+    }
+   },
+   "Engineering": {
+    "undergraduate": {
+     "rate": 74,
+     "students": 120
+    },
+    "postgraduate": {
+     "rate": 64,
+     "students": 30
+    }
+   },
+   "English studies": {
+    "undergraduate": {
+     "rate": 76,
+     "students": 110
+    },
+    "postgraduate": {
+     "rate": 82,
+     "students": 40
+    }
+   },
+   "Media, journalism and communications": {
+    "undergraduate": {
+     "rate": 75,
+     "students": 610
+    },
+    "postgraduate": {
+     "rate": 85,
+     "students": 70
+    }
+   },
+   "Economics": {
+    "undergraduate": {
+     "rate": 83,
+     "students": 80
+    }
+   },
+   "Health and social care": {
+    "undergraduate": {
+     "rate": 74,
+     "students": 1080
+    },
+    "postgraduate": {
+     "rate": 73,
+     "students": 270
+    }
+   },
+   "Law": {
+    "undergraduate": {
+     "rate": 79,
+     "students": 480
+    },
+    "postgraduate": {
+     "rate": 57,
+     "students": 100
+    }
+   },
+   "Sociology, social policy and anthropology": {
+    "undergraduate": {
+     "rate": 75,
+     "students": 1120
+    },
+    "postgraduate": {
+     "rate": 63,
+     "students": 260
+    }
+   },
+   "Architecture, building and planning": {
+    "undergraduate": {
+     "rate": 77,
+     "students": 250
+    }
+   },
+   "Biosciences": {
+    "undergraduate": {
+     "rate": 80,
+     "students": 260
+    },
+    "postgraduate": {
+     "rate": 92,
+     "students": 40
+    }
+   },
+   "Chemistry": {
+    "undergraduate": {
+     "rate": 75,
+     "students": 60
+    },
+    "postgraduate": {
+     "rate": 81,
+     "students": 20
+    }
+   },
+   "Allied health": {
+    "undergraduate": {
+     "rate": 85,
+     "students": 420
+    },
+    "postgraduate": {
+     "rate": 84,
+     "students": 110
+    }
+   },
+   "Medical sciences": {
+    "undergraduate": {
+     "rate": 76,
+     "students": 170
+    },
+    "postgraduate": {
+     "rate": 85,
+     "students": 40
+    }
+   },
+   "Agriculture, food and related studies": {
+    "postgraduate": {
+     "rate": 95,
+     "students": 60
+    }
+   }
+  }
+ }
+}

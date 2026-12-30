@@ -1,12 +1,12 @@
-
-
 # London Met concept: Job Market
 
 > **Unofficial student project.** Not affiliated with or endorsed by London Metropolitan University.
 
 A university website concept with one added idea: a **Job Market** tab. Search a course and see what its graduates do next, using official public data.
 
-![Computer Science page: score, explanation and vacancies chart](docs/Demonstration)
+[![Demo: searching a course, its score, vacancies chart, graduate outcomes and summary](docs/demo.gif)](docs/demo.mp4)
+
+[Watch the video in better quality](docs/demo.mp4)
 
 ## Features
 
